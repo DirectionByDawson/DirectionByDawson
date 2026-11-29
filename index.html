@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dawson Bonnell | Sport Marketing, Design &amp; Leadership</title>
+<meta name="description" content="Dawson Bonnell: sport marketing, design, and leadership. Brand systems for the Lawrence Aquahawks and the KU Swim &amp; Dive Club.">
+<meta name="keywords" content="Dawson Bonnell, sport marketing, design, leadership, brand strategy, swim club">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="trail-canvas"></canvas>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<header class="topbar">
+  <a href="index.html" class="brand">
+    <span class="brand-mark"><img src="images/LogosDBD-03.png" alt="Direction by Dawson logo"></span>
+    <span class="brand-word">Direction<small>By Dawson</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navOverlay">
+    Menu
+    <span class="bars"><span></span><span></span><span></span></span>
+  </button>
+</header>
+
+<nav class="overlay" id="navOverlay">
+  <div class="overlay-links">
+    <a href="index.html#work">Sport Marketing</a>
+    <a href="about.html">About me</a>
+    <a href="contact.html">Contact me</a>
+    <a href="Dawson%20Bonnell%20-%20Marketing%20%26%20Design%20-%20Fall%202026.pdf" target="_blank" rel="noopener">CV</a>
+    <a href="contact.html#social">Social links</a>
+  </div>
+  <div class="overlay-side">
+    <div>
+      <div class="contact-row">
+        <span class="role">Email</span>
+        <button data-email="directionbydawson@gmail.com" class="copy-email">directionbydawson@gmail.com</button>
+      </div>
+    </div>
+    <div>
+      <div class="overlay-socials">
+        <a href="https://www.instagram.com/directionbydawson/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/dawsonbonnell" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Dawson Bonnell</div>
+    <h1><strong>Every project<br>needs a <span class="accent">direction</span>.</strong></h1>
+    <p>Dawson Bonnell brings sport marketing, design, and leadership together, using data to build campaigns, decisions, and brand systems that last.</p>
+    <div class="hero-tags">
+      <span>Sport Marketing</span>
+      <span>Design</span>
+      <span>Leadership</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn" href="DB-2026Portfolio.pdf" target="_blank" rel="noopener">View my portfolio here &rarr;</a>
+      <a class="btn ghost" href="contact.html">Contact me</a>
+    </div>
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="section-head">
+      <h2>Sport Marketing Projects</h2>
+      <p>Tap a project to open it.</p>
+    </div>
+    <div class="work-grid">
+      <button type="button" class="work-card" data-id="0" aria-label="Open Lawrence Aquahawks">
+        <img class="card-cover" src="images/LA.Overview-01.png" alt="" loading="lazy">
+        <div class="work-meta"><div class="tag">Brand System</div><h3>Lawrence Aquahawks</h3></div>
+      </button>
+      <button type="button" class="work-card" data-id="1" aria-label="Open KU Swim &amp; Dive Club">
+        <img class="card-cover" src="images/KUSDC.Logo.png" alt="" loading="lazy">
+        <div class="work-meta"><div class="tag">Leadership</div><h3>KU Swim &amp; Dive Club</h3></div>
+      </button>
+    </div>
+  </section>
+
+  <section class="contact-cta" id="contact">
+    <h2>Let&rsquo;s build<br>something with direction.</h2>
+    <a class="go" href="contact.html">Contact me &rarr;</a>
+    <div class="social-row">
+      <a href="https://www.linkedin.com/in/dawsonbonnell" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/directionbydawson/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+</main>
+
+<div class="card-modal" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+  <div class="card-overlay" id="cardOverlay"></div>
+  <div class="project-card-panel">
+    <div class="card-left">
+      <button type="button" class="card-exit" id="cardExit" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <h2 class="card-title" id="cardTitle"></h2>
+      <div class="card-scroll" id="cardScroll">
+        <div class="card-meta">
+          <div class="m"><span>Category</span><b id="cardCat"></b></div>
+          <div class="m"><span>Role</span><b id="cardRole"></b></div>
+        </div>
+        <p class="card-desc" id="cardDesc"></p>
+      </div>
+    </div>
+    <div class="card-right"><div class="card-gallery" id="cardGallery"></div></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner" id="lightboxInner"></div>
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+
+<footer>
+  <span>© 2026 Dawson Bonnell | Direction by Dawson</span>
+</footer>
+<script src="main.js"></script>
+<script src="project-cards.js"></script>
+</body>
+</html>
