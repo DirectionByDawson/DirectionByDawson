@@ -5,76 +5,20 @@ const projects = [
   "role": "Brand Analyst & Designer",
   "desc": "My work with the Lawrence Aquahawks, a competitive youth swim program with roots dating back to 1968, was a deep dive into turning legacy into a cohesive, modern identity. After decades of growth, the club was dealing with fragmented visuals and mark usage confusion across its gear and communications. Stepping in as a brand analyst and designer, I audited their existing footprint and built a complete, scalable brand system from the ground up, including standardized logos, color architecture, apparel asset packages, and formal brand guidelines. The goal wasn’t just to refresh how the team looked on the pool deck, but to create a practical, unified visual language that honors their history while giving the program the energy and clarity to grow.",
   "gallery": [
-   {
-    "img": "images/aq-01.webp",
-    "label": "Instagram Feed",
-    "cls": "full wide"
-   },
-   {
-    "img": "images/aq-02.webp",
-    "label": "Long Course Champs",
-    "cls": ""
-   },
-   {
-    "img": "images/aq-03.webp",
-    "label": "Championship Oval",
-    "cls": ""
-   },
-   {
-    "img": "images/aq-04.webp",
-    "label": "Wordmark",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-05.webp",
-    "label": "Gray Tees",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-06.webp",
-    "label": "Yellow Tees",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-07.webp",
-    "label": "Swimming Wordmark",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-08.webp",
-    "label": "1968 Shield",
-    "cls": "dk"
-   },
-   {
-    "img": "images/aq-09.webp",
-    "label": "Long Sleeves",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-10.webp",
-    "label": "Futures Team",
-    "cls": ""
-   },
-   {
-    "img": "images/aq-11.webp",
-    "label": "Goin’ for the Gold",
-    "cls": ""
-   },
-   {
-    "img": "images/aq-12.webp",
-    "label": "Won’t Stop 2023",
-    "cls": ""
-   },
-   {
-    "img": "images/aq-13.webp",
-    "label": "Join the Club",
-    "cls": "wide"
-   },
-   {
-    "img": "images/aq-14.webp",
-    "label": "Championship Tee Graphic",
-    "cls": ""
-   }
+   { "img": "LA.Overview-01.png", "label": "Instagram Feed", "cls": "full wide" },
+   { "img": "LA.Overview-02.png", "label": "Long Course Champs", "cls": "" },
+   { "img": "LA.Overview-03.png", "label": "Championship Oval", "cls": "" },
+   { "img": "LA.Overview-06.png", "label": "Wordmark", "cls": "wide" },
+   { "img": "LA.Overview-07.png", "label": "Gray Tees", "cls": "wide" },
+   { "img": "LA.Overview-08.png", "label": "Yellow Tees", "cls": "wide" },
+   { "img": "LA.Overview-09.png", "label": "Swimming Wordmark", "cls": "wide" },
+   { "img": "LA.Overview-10.png", "label": "1968 Shield", "cls": "dk" },
+   { "img": "LA.Overview-11.png", "label": "Long Sleeves", "cls": "wide" },
+   { "img": "LA.Overview-12.png", "label": "Futures Team", "cls": "" },
+   { "img": "LA.Overview-13.png", "label": "Goin’ for the Gold", "cls": "" },
+   { "img": "LA.Overview-14.png", "label": "Won’t Stop 2023", "cls": "" },
+   { "img": "LA.Overview-15.png", "label": "Join the Club", "cls": "wide" },
+   { "img": "LA.Overview-16.png", "label": "Championship Tee Graphic", "cls": "" }
   ]
  },
  {
@@ -83,46 +27,16 @@ const projects = [
   "role": "President",
   "desc": "Leading the <strong>University of Kansas Swim & Dive Club</strong> as President has been my real-world testing ground for organizational leadership, operations, and brand building. Running a student-led competitive program means wearing every hat, from coaching and managing facility logistics to overseeing financial budgeting, meet travel, and athlete recruitment. Whether I’m coordinating the team’s road to College Club Swimming Nationals or shaping how we position the club to incoming swimmers, the role constantly challenges me to balance big-picture strategy with day-to-day execution. It’s where my passion for the sport meets the practical realities of managing a budget, a culture, and a growing community.",
   "gallery": [
-   {
-    "img": "images/ku-01.webp",
-    "label": "Meet Results",
-    "cls": "full"
-   },
-   {
-    "img": "images/ku-02.webp",
-    "label": "Instagram Grid",
-    "cls": "dk"
-   },
-   {
-    "img": "images/ku-03.webp",
-    "label": "Primary Logo",
-    "cls": ""
-   },
-   {
-    "img": "images/ku-04.webp",
-    "label": "Meet Recap",
-    "cls": "full"
-   },
-   {
-    "img": "images/ku-05.webp",
-    "label": "Meet Schedule",
-    "cls": "full"
-   },
-   {
-    "img": "images/ku-06.webp",
-    "label": "Facility",
-    "cls": "full"
-   },
-   {
-    "img": "images/ku-07.webp",
-    "label": "GroupMe Launch",
-    "cls": "full"
-   },
-   {
-    "img": "images/ku-08.webp",
-    "label": "Team Scores & Records",
-    "cls": "full"
-   }
+   { "img": "KUSCRENDEZVOIS@THEZOU-03.png", "label": "Meet Results", "cls": "full" },
+   { "img": "KUSCRENDEZVOIS@THEZOU-04.png", "label": "Instagram Grid", "cls": "dk" },
+   { "img": "KUSDC.Logo.png", "label": "Primary Logo", "cls": "" },
+   { "img": "KUSDC.TEMPLATES-01.png", "label": "Meet Recap", "cls": "full" },
+   { "img": "KUSDC.TEMPLATES-11.png", "label": "Meet Schedule", "cls": "full" },
+   { "img": "KUSDC.S&CFACILITY-02.png", "label": "Facility", "cls": "full" },
+   { "img": "KUSDC..MembPlans-01.png", "label": "Membership Plans", "cls": "full" },
+   { "img": "KUSDC.TEMPLATES.26-27.png", "label": "Team Templates", "cls": "full" },
+   { "img": "KUSDC.1Month.png", "label": "One Month", "cls": "full" },
+   { "img": "KUSDC.TEMPLATES.png", "label": "Team Scores & Records", "cls": "full" }
   ]
  }
 ];
